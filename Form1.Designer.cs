@@ -19,7 +19,7 @@
         {
             lblDurum = new Label();
             lblIstatistik = new Label();
-            Kayitlar = new ListBox();
+            lstKayitlar = new ListBox();
             btnBaslat = new Button();
             btnDurdur = new Button();
             btnTemizle = new Button();
@@ -46,14 +46,14 @@
             lblIstatistik.TabIndex = 1;
             lblIstatistik.Text = "Toplam Tuş: 0 | En Sık: -";
             // 
-            // Kayitlar
+            // lstKayitlar
             // 
-            Kayitlar.BackColor = Color.Silver;
-            Kayitlar.FormattingEnabled = true;
-            Kayitlar.Location = new Point(196, 88);
-            Kayitlar.Name = "Kayitlar";
-            Kayitlar.Size = new Size(686, 364);
-            Kayitlar.TabIndex = 2;
+            lstKayitlar.BackColor = Color.Silver;
+            lstKayitlar.FormattingEnabled = true;
+            lstKayitlar.Location = new Point(183, 94);
+            lstKayitlar.Name = "lstKayitlar";
+            lstKayitlar.Size = new Size(686, 364);
+            lstKayitlar.TabIndex = 2;
             // 
             // btnBaslat
             // 
@@ -64,6 +64,7 @@
             btnBaslat.TabIndex = 3;
             btnBaslat.Text = "Başlat";
             btnBaslat.UseVisualStyleBackColor = false;
+            btnBaslat.Click += btnBaslat_Click;
             // 
             // btnDurdur
             // 
@@ -74,6 +75,7 @@
             btnDurdur.TabIndex = 4;
             btnDurdur.Text = "Durdur";
             btnDurdur.UseVisualStyleBackColor = false;
+            btnDurdur.Click += btnDurdur_Click;
             // 
             // btnTemizle
             // 
@@ -83,6 +85,7 @@
             btnTemizle.TabIndex = 5;
             btnTemizle.Text = "Temizle";
             btnTemizle.UseVisualStyleBackColor = true;
+            btnTemizle.Click += btnTemizle_Click;
             // 
             // btnKaydet
             // 
@@ -93,6 +96,7 @@
             btnKaydet.TabIndex = 6;
             btnKaydet.Text = ".txt Kaydet";
             btnKaydet.UseVisualStyleBackColor = false;
+            btnKaydet.Click += btnKaydet_Click;
             // 
             // Form1
             // 
@@ -104,12 +108,13 @@
             Controls.Add(btnTemizle);
             Controls.Add(btnDurdur);
             Controls.Add(btnBaslat);
-            Controls.Add(Kayitlar);
+            Controls.Add(lstKayitlar);
             Controls.Add(lblIstatistik);
             Controls.Add(lblDurum);
             KeyPreview = true;
             Name = "Form1";
             Text = "YMH219 - Key Event Logger";
+            KeyDown += Form1_KeyDown;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -118,7 +123,7 @@
 
         private Label lblDurum;
         private Label lblIstatistik;
-        private ListBox Kayitlar;
+        private ListBox lstKayitlar;
         private Button btnBaslat;
         private Button btnDurdur;
         private Button btnTemizle;
