@@ -11,7 +11,13 @@ Bu proje, Nesne Tabanlı Programlama dersi için C# Windows Forms kullanılarak 
 - İstatistik: Toplam basılan tuş sayısını ve en sık kullanılan tuşu anlık olarak hesaplayıp dönderir.
 - Kontrol Yönetimi: Kaydı başlatma, durdurma ve ekranı/sayaçları tek tuşla sıfırlama imkânı sunar.
 - Dışa Aktarma (.txt): Kaydedilen tuş geçmişini ve istatistik özetini metin belgesi olarak bilgisayara aktarıyor.
-
+  
+## Çalıştırma Adımları
+1. Bu depoyu bilgisayarınıza klonlayın.
+2. YMH219-KeyEventLogger.slnx dosyasını *Visual Studio 2022/2026* ile açın.
+3. Üst menüden F5 butonuna veya yukarıda yazan START tuşuna basarak uygulamayı çalıştırın.
+4. Uygulama açıldığında Başlat butonuna tıklayın ve klavyeden tuşlara basarak anlık kaydı ve istatistikleri gözlemleyin.
+   
 ## Kullanılan Teknolojiler
 - C# /.NET Windows Forms
 - System.IO (Dosya yazma işlemleri)
